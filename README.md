@@ -49,11 +49,6 @@ FPGA-writeConfig -f /home/root/config_file.rbf
     └── arch_linux_arm_build_guide.md # Option 2: Arch Linux ARM (Docker + QEMU)
 ```
 
-## Related Research
-
-This platform and OS build workflow are used in:
-- O. Krulikovskyi, N. F. Charlot, S. Haliuk, V. Bobrovs, and M. Dimian, *"Multi-Sweep Cumulative-Piecewise Algorithm for Pulse Reconstruction in a Picosecond SoC FPGA Signal Capture Device"* (submitted to *Electronics*, MDPI).
-
 ## License
 
 This documentation is released under the [MIT License](https://opensource.org/licenses/MIT).
