@@ -51,4 +51,4 @@ FPGA-writeConfig -f /home/root/config_file.rbf
 
 ## License
 
-This documentation is released under the [MIT License](https://opensource.org/licenses/MIT).
+This documentation is released under the [MIT License](LICENSE).
