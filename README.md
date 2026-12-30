@@ -12,7 +12,7 @@ Two complete, reproducible build workflows are provided:
    - **Bootloader:** `u-boot-socfpga` (`socfpga_v2024.07`) with Quartus/SoC EDS SPL handoff.
    - **Kernel:** `linux-socfpga` (`socfpga-6.18.2-lts`).
    - **Userspace:** Yocto `core-image-full-cmdline` with `devmem2`, `python3`, `Django`, `matplotlib`, and `rstoolsCY5` (`FPGA-writeConfig`) pre-installed.
-2. **[Arch Linux ARM (armv7h) Build Guide](docs/arch_linux_arm_build_guide.md)**
+2. **[Arch Linux ARM (armv7h) Build Guide](arch_linux_arm_build_guide.md)**
    - **Bootloader:** Upstream U-Boot (`v2026.07`) with SPL.
    - **Kernel:** Upstream Linux (`v6.12.103`) with optional custom bridge DTB (`bridges.dtb`).
    - **Userspace:** Arch Linux ARM (`armv7h`) assembled reproducibly inside Docker + QEMU (`qemu-arm-static`).
