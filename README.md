@@ -8,7 +8,7 @@ It covers bootloader and kernel compilation, root filesystem generation, SD card
 
 Two complete, reproducible build workflows are provided:
 
-1. **[Yocto Project (Scarthgap) Build Guide](yocto_build_guide.md)**
+1. **[Yocto Project (Scarthgap) Build Guide](yocto_build_guide)**
    - **Bootloader:** `u-boot-socfpga` (`socfpga_v2024.07`) with Quartus/SoC EDS SPL handoff.
    - **Kernel:** `linux-socfpga` (`socfpga-6.18.2-lts`).
    - **Userspace:** Yocto `core-image-full-cmdline` with `devmem2`, `python3`, `Django`, `matplotlib`, and `rstoolsCY5` (`FPGA-writeConfig`) pre-installed.
